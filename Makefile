@@ -1,34 +1,25 @@
-PYTHON ?= python3
-SCHEMA := worm_audit_ledger.sql
-REGISTRY := us_israel_primary_source_audit_registry_2026.json
-DOSSIER := us_israel_bilateral_architecture_causal_dossier_2026.md
-DB := us_israel_audit_ledger.db
-CSV_OUT := us_israel_parsed_audit_records.csv
-RECEIPT := us_israel_audit_receipt.json
+CXX := g++
+CXXFLAGS := -std=c++20 -O2 -Wall -Wextra -Werror -pedantic
+BUILD_DIR := build
+EDGE_BIN := $(BUILD_DIR)/geoint_fusion_kernel
 
-.PHONY: test audit verify live-fedreg live-propublica live-usaspending live-fara clean
+.PHONY: all compile run test clean
 
-test:
-	$(PYTHON) -m unittest test_audit_parser.py -v
+all: compile test
 
-audit:
-	$(PYTHON) us_israel_audit_parser.py --db $(DB) --schema $(SCHEMA) --registry $(REGISTRY) \
-		audit-dossier --dossier $(DOSSIER) --csv-out $(CSV_OUT) --receipt-out $(RECEIPT)
+compile: $(EDGE_BIN)
 
-verify:
-	$(PYTHON) us_israel_audit_parser.py --db $(DB) --schema $(SCHEMA) --registry $(REGISTRY) verify-worm
+$(EDGE_BIN): edge_kernel/geoint_fusion_kernel.cpp
+	mkdir -p $(BUILD_DIR)
+	$(CXX) $(CXXFLAGS) -o $@ $<
+	chmod +x hpc/submit_multicluster.sh
 
-live-fedreg:
-	$(PYTHON) us_israel_audit_parser.py --db $(DB) --schema $(SCHEMA) --registry $(REGISTRY) fetch-live --adapter fedreg
+run: compile
+	rm -f $(BUILD_DIR)/titan_worm_ledger.sqlite3*
+	python3 core/hol_deontic_merkle_engine.py
 
-live-propublica:
-	$(PYTHON) us_israel_audit_parser.py --db $(DB) --schema $(SCHEMA) --registry $(REGISTRY) fetch-live --adapter propublica990
-
-live-usaspending:
-	$(PYTHON) us_israel_audit_parser.py --db $(DB) --schema $(SCHEMA) --registry $(REGISTRY) fetch-live --adapter usaspending
-
-live-fara:
-	$(PYTHON) us_israel_audit_parser.py --db $(DB) --schema $(SCHEMA) --registry $(REGISTRY) fetch-live --adapter fara
+test: compile
+	python3 -m unittest discover -s tests -p "test_*.py" -v
 
 clean:
-	rm -f $(DB) $(DB)-wal $(DB)-shm $(CSV_OUT) $(RECEIPT)
+	rm -rf $(BUILD_DIR)
