@@ -1,0 +1,37 @@
+volume,directory,filename,size_bytes,timestamp_or_status,base_or_direct_url
+Seismicity_v1,by type of platform into the following directories,EXERCISES.TXT,,,https://www.ngdc.noaa.gov/hazard/data/cdroms/Seismicity_v1/
+Seismicity_v2,by type of platform into the following directories,EXERCISES.TXT,,,https://www.ngdc.noaa.gov/hazard/data/cdroms/Seismicity_v2/
+Seismicity_v1,data/,https://www.ngdc.noaa.gov/ngdc.html,,LIVE_HTTP_200,https://www.ngdc.noaa.gov/hazard/data/cdroms/Seismicity_v1/data/https://www.ngdc.noaa.gov/ngdc.html
+Seismicity_v1,data/,https://www.ngdc.noaa.gov/ngdcinfo/privacy.html,,LIVE_HTTP_200,https://www.ngdc.noaa.gov/hazard/data/cdroms/Seismicity_v1/data/https://www.ngdc.noaa.gov/ngdcinfo/privacy.html
+Seismicity_v1,data/,cam/,,LIVE_HTTP_200,https://www.ngdc.noaa.gov/hazard/data/cdroms/Seismicity_v1/data/cam/
+Seismicity_v1,data/,canada/,,LIVE_HTTP_200,https://www.ngdc.noaa.gov/hazard/data/cdroms/Seismicity_v1/data/canada/
+Seismicity_v1,data/,caribno/,,LIVE_HTTP_200,https://www.ngdc.noaa.gov/hazard/data/cdroms/Seismicity_v1/data/caribno/
+Seismicity_v1,data/,dnag/,,LIVE_HTTP_200,https://www.ngdc.noaa.gov/hazard/data/cdroms/Seismicity_v1/data/dnag/
+Seismicity_v1,data/,mexico/,,LIVE_HTTP_200,https://www.ngdc.noaa.gov/hazard/data/cdroms/Seismicity_v1/data/mexico/
+Seismicity_v1,data/,supplmnt/,,LIVE_HTTP_200,https://www.ngdc.noaa.gov/hazard/data/cdroms/Seismicity_v1/data/supplmnt/
+Seismicity_v1,data/,topo/,,LIVE_HTTP_200,https://www.ngdc.noaa.gov/hazard/data/cdroms/Seismicity_v1/data/topo/
+Seismicity_v1,data/,usa/,,LIVE_HTTP_200,https://www.ngdc.noaa.gov/hazard/data/cdroms/Seismicity_v1/data/usa/
+Seismicity_v1,data/,usgs/,,LIVE_HTTP_200,https://www.ngdc.noaa.gov/hazard/data/cdroms/Seismicity_v1/data/usgs/
+Seismicity_v1,data/,mailto:ncei.info@noaa.gov,,LIVE_HTTP_200,https://www.ngdc.noaa.gov/hazard/data/cdroms/Seismicity_v1/data/mailto:ncei.info@noaa.gov
+Seismicity_v1,data/,http://www.commerce.gov,,LIVE_HTTP_200,https://www.ngdc.noaa.gov/hazard/data/cdroms/Seismicity_v1/data/http://www.commerce.gov
+Seismicity_v1,data/,http://www.noaa.gov/,,LIVE_HTTP_200,https://www.ngdc.noaa.gov/hazard/data/cdroms/Seismicity_v1/data/http://www.noaa.gov/
+Seismicity_v1,data/,http://www.nesdis.noaa.gov/,,LIVE_HTTP_200,https://www.ngdc.noaa.gov/hazard/data/cdroms/Seismicity_v1/data/http://www.nesdis.noaa.gov/
+Seismicity_v1,data/,https://www.ngdc.noaa.gov/,,LIVE_HTTP_200,https://www.ngdc.noaa.gov/hazard/data/cdroms/Seismicity_v1/data/https://www.ngdc.noaa.gov/
+Seismicity_v2,data/,https://www.ngdc.noaa.gov/ngdc.html,,LIVE_HTTP_200,https://www.ngdc.noaa.gov/hazard/data/cdroms/Seismicity_v2/data/https://www.ngdc.noaa.gov/ngdc.html
+Seismicity_v2,data/,https://www.ngdc.noaa.gov/ngdcinfo/privacy.html,,LIVE_HTTP_200,https://www.ngdc.noaa.gov/hazard/data/cdroms/Seismicity_v2/data/https://www.ngdc.noaa.gov/ngdcinfo/privacy.html
+Seismicity_v2,data/,africa/,,LIVE_HTTP_200,https://www.ngdc.noaa.gov/hazard/data/cdroms/Seismicity_v2/data/africa/
+Seismicity_v2,data/,antarc/,,LIVE_HTTP_200,https://www.ngdc.noaa.gov/hazard/data/cdroms/Seismicity_v2/data/antarc/
+Seismicity_v2,data/,asia/,,LIVE_HTTP_200,https://www.ngdc.noaa.gov/hazard/data/cdroms/Seismicity_v2/data/asia/
+Seismicity_v2,data/,australa/,,LIVE_HTTP_200,https://www.ngdc.noaa.gov/hazard/data/cdroms/Seismicity_v2/data/australa/
+Seismicity_v2,data/,europe/,,LIVE_HTTP_200,https://www.ngdc.noaa.gov/hazard/data/cdroms/Seismicity_v2/data/europe/
+Seismicity_v2,data/,globecat/,,LIVE_HTTP_200,https://www.ngdc.noaa.gov/hazard/data/cdroms/Seismicity_v2/data/globecat/
+Seismicity_v2,data/,oceania/,,LIVE_HTTP_200,https://www.ngdc.noaa.gov/hazard/data/cdroms/Seismicity_v2/data/oceania/
+Seismicity_v2,data/,origcats/,,LIVE_HTTP_200,https://www.ngdc.noaa.gov/hazard/data/cdroms/Seismicity_v2/data/origcats/
+Seismicity_v2,data/,sam/,,LIVE_HTTP_200,https://www.ngdc.noaa.gov/hazard/data/cdroms/Seismicity_v2/data/sam/
+Seismicity_v2,data/,topo/,,LIVE_HTTP_200,https://www.ngdc.noaa.gov/hazard/data/cdroms/Seismicity_v2/data/topo/
+Seismicity_v2,data/,usgs/,,LIVE_HTTP_200,https://www.ngdc.noaa.gov/hazard/data/cdroms/Seismicity_v2/data/usgs/
+Seismicity_v2,data/,mailto:ncei.info@noaa.gov,,LIVE_HTTP_200,https://www.ngdc.noaa.gov/hazard/data/cdroms/Seismicity_v2/data/mailto:ncei.info@noaa.gov
+Seismicity_v2,data/,http://www.commerce.gov,,LIVE_HTTP_200,https://www.ngdc.noaa.gov/hazard/data/cdroms/Seismicity_v2/data/http://www.commerce.gov
+Seismicity_v2,data/,http://www.noaa.gov/,,LIVE_HTTP_200,https://www.ngdc.noaa.gov/hazard/data/cdroms/Seismicity_v2/data/http://www.noaa.gov/
+Seismicity_v2,data/,http://www.nesdis.noaa.gov/,,LIVE_HTTP_200,https://www.ngdc.noaa.gov/hazard/data/cdroms/Seismicity_v2/data/http://www.nesdis.noaa.gov/
+Seismicity_v2,data/,https://www.ngdc.noaa.gov/,,LIVE_HTTP_200,https://www.ngdc.noaa.gov/hazard/data/cdroms/Seismicity_v2/data/https://www.ngdc.noaa.gov/

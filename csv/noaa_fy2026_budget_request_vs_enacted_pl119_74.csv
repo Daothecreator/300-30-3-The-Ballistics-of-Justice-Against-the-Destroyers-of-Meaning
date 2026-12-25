@@ -1,0 +1,18 @@
+budget_line,account,fy2025_base_thousands_usd,fy2026_request_thousands_usd,request_delta_thousands_usd,request_fte_change,request_positions_change,fy2026_enacted_pl119_74_thousands_usd,enacted_vs_fy25_delta_thousands_usd,legislative_outcome_notes,primary_source
+OAR Total (ORF),ORF,668438,0,-668438,-788,-876,588881,-79557,Termination rejected by Congress; USWRP/Tornado/JTTI moved to NWS,NOAA FY26 CJ; Pub. L. 119-74 CJS JES
+OAR Climate Laboratories and Cooperative Institutes,ORF,102292,0,-102292,-204,-216,104102,1810,Proposed termination rejected; funded above FY25 base,NOAA FY26 CJ (OAR-5); Pub. L. 119-74 CJS JES
+OAR Regional Climate Data and Information,ORF,47932,0,-47932,-28,-28,48932,1000,Proposed termination rejected; funded above FY25 base,NOAA FY26 CJ (OAR-6); Pub. L. 119-74 CJS JES
+OAR Climate Competitive Research,ORF,,0,,,,71116,,Funded in Pub. L. 119-74 CJS JES,Pub. L. 119-74 CJS JES
+OAR Weather Laboratories and Cooperative Institutes,ORF,90156,0,-90156,-244,-285,94000,3844,Proposed termination rejected; funded above FY25 base,NOAA FY26 CJ (OAR-10); Pub. L. 119-74 CJS JES
+OAR Ocean Laboratories and Cooperative Institutes,ORF,39500,0,-39500,-111,-131,40000,500,Proposed termination rejected; funded above FY25 base,NOAA FY26 CJ (OAR-19); Pub. L. 119-74 CJS JES
+OAR National Sea Grant College Program,ORF,80000,0,-80000,-20,-20,80000,0,Proposed termination rejected; level funded,NOAA FY26 CJ (OAR-20); Pub. L. 119-74 CJS JES
+OAR Sea Grant Aquaculture Research,ORF,11500,0,-11500,-4,-4,14000,2500,Proposed termination rejected; increased by $2.5M,NOAA FY26 CJ (OAR-21); Pub. L. 119-74 CJS JES
+OAR Ocean Exploration and Research,ORF,46000,46000,0,-35,,47000,1000,Requested transfer to NOS (+37 FTE); retained in OAR by Congress,"NOAA FY26 CJ (OAR-22, NOS-9); Pub. L. 119-74 CJS JES"
+OAR High Performance Computing Initiatives,ORF,,,,,,18231,,Requested transfer to NWS; funded in OAR under Pub. L. 119-74,Pub. L. 119-74 CJS JES
+NOS Total (ORF),ORF,720456,434247,-286209,-156,-212,677202,-43254,Restored $242.955M above request,NOAA FY26 CJ; Pub. L. 119-74 CJS JES
+NMFS Total (ORF),ORF,1153591,789327,-364264,-887,-1012,1121703,-31888,Restored $332.376M above request,NOAA FY26 CJ; Pub. L. 119-74 CJS JES
+NWS Total (ORF),ORF,1252247,1318727,66480,46,44,1351016,98769,Includes adopted OAR weather/radar transitions,NOAA FY26 CJ; Pub. L. 119-74 CJS JES
+NESDIS Total (ORF),ORF,386913,336000,-50913,13,-22,397500,10587,Funded $61.5M above request,NOAA FY26 CJ; Pub. L. 119-74 CJS JES
+Total NOAA ORF Program Level (Enacted),ORF,,,,,,4968036,,"Includes $399,644K P&D transfer and $28,000K recoveries",Pub. L. 119-74 CJS JES
+Total NOAA PAC (Enacted),PAC,,,,,,1589899,,"Procurement, Acquisition and Construction account",Pub. L. 119-74 CJS JES
+Total NOAA Direct Obligations (CJ Summary),ALL,7057243,5095544,-1961699,-2108,-2313,,,"FY25 Base 12,402 FTE / 13,258 pos -> FY26 Req 10,294 FTE / 10,945 pos",NOAA FY26 Congressional Justification
